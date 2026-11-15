@@ -16,14 +16,14 @@
 <style>body{font-family:-apple-system,system-ui,sans-serif;max-width:760px;margin:0 auto;padding:24px 16px;line-height:1.6;color:#1A1040}h1{font-size:28px}h2{font-size:19px;margin-top:28px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #ccc;padding:6px;text-align:left;vertical-align:top}</style>
 </head><body>
 <h1>KaçGün Gizlilik Politikası</h1>
-<p>Son güncelleme: 10 Kasım 2026</p>
+<p>Son güncelleme: 15 Kasım 2026</p>
 
 <h2>1. Özet</h2>
 <ul>
 <li>KaçGün'de <strong>hesap yoktur</strong>; ad, e-posta veya telefon numarası istemeyiz.</li>
 <li>Kartlarınız, serileriniz, günlükleriniz, notlarınız, görevleriniz, su kayıtlarınız ve <strong>sağlık / adet döngüsü verileriniz yalnızca cihazınızda</strong> saklanır ve sunucularımıza gönderilmez.</li>
 <li>Uygulamada <strong>reklam yoktur</strong>, sizi uygulamalar ve web siteleri arasında <strong>takip etmeyiz</strong> (izleme / tracking yok).</li>
-<li>Üç üçüncü taraf hizmeti kullanırız: çökme ve performans tanısı için <strong>Sentry</strong>, satın alma doğrulaması için <strong>RevenueCat</strong>, anonim ürün analitiği için <strong>PostHog</strong> (AB bulutu). Ödemeleri <strong>Apple</strong> işler.</li>
+<li>Üç üçüncü taraf hizmeti kullanırız: çökme ve performans tanısı için <strong>Sentry</strong>, satın alma doğrulaması için <strong>RevenueCat</strong>, anonim ürün analitiği için <strong>PostHog</strong> (AB bulutu). Apple Ads reklamlarımızın sonucunu RevenueCat üzerinden kimliksiz ölçeriz (5. bölüm). Ödemeleri <strong>Apple</strong> işler.</li>
 <li>Her internet hizmetinde olduğu gibi, uygulama bu sağlayıcılara bağlandığında cihazınızın IP adresi teknik olarak onlara ulaşır; profil çıkarma amacıyla saklanmasını istemeyiz ve PostHog IP adresinden konum çıkarmayacak şekilde yapılandırılmıştır.</li>
 </ul>
 
@@ -52,6 +52,7 @@
 
 <h2>5. RevenueCat ve Apple (satın almalar)</h2>
 <p>Premium satın alımlarını doğrulamak ve geri yüklemek için RevenueCat (RevenueCat, Inc., ABD) kullanılır. RevenueCat, SDK'nın rastgele oluşturduğu <strong>anonim bir kullanıcı kimliği</strong>, cihazınızın satıcı tanımlayıcısını (IDFV; RevenueCat SDK'sı her istekle gönderir, reklam kimliği IDFA değildir ve takip için kullanılmaz), Apple'dan gelen satın alma/abonelik kayıtları (ürün, tarih, deneme ve yenileme durumu), mağaza ülkesi/para birimi ile uygulama ve cihaz sürüm bilgilerini işler. Ayrıca PostHog'un oluşturduğu anonim analitik kimliği RevenueCat'e bir öznitelik (<code>$posthogUserId</code>) olarak yazılır. Ad, e-posta veya uygulama içeriğiniz RevenueCat'e gönderilmez.</p>
+<p><strong>Apple Ads (reklam ölçümü):</strong> Uygulamayı App Store’daki bir Apple Ads (Apple Search Ads) reklamından indirdiyseniz, iOS’un AdServices çerçevesi bir atıf jetonu oluşturur ve RevenueCat SDK’sı bu jetonu RevenueCat’e gönderir. RevenueCat jetonu Apple’a sorarak yalnız kampanya düzeyinde bilgiyi (kampanya, reklam grubu, anahtar kelime, ülke, tıklama zamanı) alır ve anonim RevenueCat kimliğinize ekler; bunu yalnız kendi reklamlarımızın kaç indirme ve satın alma getirdiğini ölçmek için kullanırız. Jeton ve Apple’ın verdiği bilgi sizi veya cihazınızı tanımlamaz; reklam kimliği (IDFA) kullanılmaz, uygulama izleme izni istenmez ve Apple’a göre bu ölçüm izleme (tracking) sayılmaz. Reklam yoluyla gelmediyseniz kampanya bilgisi oluşmaz.</p>
 <p>Ödemeler, iadeler ve abonelik yönetimi tamamen <strong>Apple</strong> tarafından Apple hesabınız üzerinden yapılır; kart bilgilerinizi görmeyiz.</p>
 
 <h2>6. Paylaşım</h2>

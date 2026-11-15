@@ -16,14 +16,14 @@
 <style>body{font-family:-apple-system,system-ui,sans-serif;max-width:760px;margin:0 auto;padding:24px 16px;line-height:1.6;color:#1A1040}h1{font-size:28px}h2{font-size:19px;margin-top:28px}</style>
 </head><body>
 <h1>KaçGün Privacy Policy</h1>
-<p>Last updated: 10 November 2026</p>
+<p>Last updated: 15 November 2026</p>
 
 <h2>1. Summary</h2>
 <ul>
 <li>KaçGün has <strong>no accounts</strong>. We never ask for your name, email or phone number.</li>
 <li>Your cards, streaks, journals, notes, to-dos, water logs and <strong>health / period cycle data stay on your device</strong> and are never sent to our servers.</li>
 <li>There is <strong>no advertising</strong> and we do <strong>not track</strong> you across apps or websites.</li>
-<li>We use three third-party services: <strong>Sentry</strong> for crash and performance diagnostics, <strong>RevenueCat</strong> to validate purchases and <strong>PostHog</strong> (EU cloud) for anonymous product analytics. Payments are processed by <strong>Apple</strong>.</li>
+<li>We use three third-party services: <strong>Sentry</strong> for crash and performance diagnostics, <strong>RevenueCat</strong> to validate purchases and <strong>PostHog</strong> (EU cloud) for anonymous product analytics. We measure the results of our Apple Ads through RevenueCat without identifying you (section 5). Payments are processed by <strong>Apple</strong>.</li>
 <li>Like any internet service, these providers technically receive your device's IP address when the app connects to them; we do not ask them to store it for profiling, and PostHog is configured not to derive a location from it.</li>
 </ul>
 
@@ -52,6 +52,7 @@
 
 <h2>5. RevenueCat and Apple (purchases)</h2>
 <p>We use RevenueCat (RevenueCat, Inc., USA) to validate and restore Premium purchases. RevenueCat processes an <strong>anonymous user ID</strong> generated randomly by its SDK, your device's vendor identifier (IDFV, which the RevenueCat SDK sends with each request; this is not the advertising identifier and is not used for tracking), purchase and subscription records received from Apple (product, dates, trial and renewal status), storefront country/currency, and app and device version information. The anonymous analytics ID created by PostHog is also stored in RevenueCat as an attribute (<code>$posthogUserId</code>). Your name, email and app content are never sent to RevenueCat.</p>
+<p><strong>Apple Ads (ad measurement):</strong> If you installed the app from an Apple Ads (Apple Search Ads) ad on the App Store, iOS’s AdServices framework creates an attribution token and the RevenueCat SDK sends it to RevenueCat. RevenueCat exchanges the token with Apple for campaign-level information only (campaign, ad group, keyword, country, click time) and adds it to your anonymous RevenueCat ID; we use it solely to measure how many installs and purchases our own ads bring. Neither the token nor the information Apple returns identifies you or your device; the advertising identifier (IDFA) is not used, no tracking permission is requested and, according to Apple, this measurement is not tracking. If you did not come from an ad, no campaign information is created.</p>
 <p>Payments, refunds and subscription management are handled entirely by <strong>Apple</strong> through your Apple Account; we never see your payment details.</p>
 
 <h2>6. Sharing</h2>
